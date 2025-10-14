@@ -10,11 +10,14 @@
     <h1>Consultar Notas do Estudante</h1>
     <form action="/notas" method="post">
       <div class="mb-3">
-        <label for="matricula" class="form-label">Matrícula</label>
+        <label for="matricula" class="form-label">MatrÃ­cula</label>
         <input type="text" class="form-control" id="matricula" name="matricula" required>
       </div>
       <button type="submit" class="btn btn-primary">Consultar</button>
+      <button type="submit" formaction="/estatistica" formmethod="post" class="btn btn-info">EstatÃ­stica</button>
+      <button type="submit" formaction="/editar" formmethod="post" class="btn btn-info">EstatÃ­stica</button>
     </form>
+
   </div>
 </body>
 </html>
