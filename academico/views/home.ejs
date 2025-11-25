@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Sistema Acadêmico</title>
+  
+  <link rel="stylesheet" type="text/css" href="/public/assets/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="user-info">
+        <div class="user-avatar">👤</div>
+        <div class="user-details">
+          <h2><%= usuario.nome %></h2>
+          <p>Matrícula: <strong><%= usuario.matricula %></strong></p>
+        </div>
+      </div>
+      <h1>Sistema Acadêmico! 🎓</h1>
+      <a href="/logout" class="logout-btn">🚪 Sair</a>
+    </div>
+
+    <div class="welcome-section">
+      <h1>Bem-vindo ao Sistema Acadêmico! 🎓</h1>
+      <p>Escolha uma das opções abaixo para gerenciar suas informações</p>
+    </div>
+
+    <div class="menu-grid">
+
+      <a href="/notas" class="menu-card">
+        <div class="menu-icon">📊</div>
+        <h3>Consultar Notas</h3>
+        <p>Visualize as notas de um aluno por matrícula</p>
+      </a>
+
+      <a href="/estatistica" class="menu-card">        
+        <div class="menu-icon">📈</div>
+        <h3>Estatísticas</h3>
+        <p>Veja estatísticas detalhadas das notas do aluno</p>
+      </a>
+
+      <a href="/editar_notas" class="menu-card"> 
+        <div class="menu-icon">✏️</div>
+        <h3>Editar Notas</h3>
+        <p>Edite as notas das disciplinas de um aluno</p>
+      </a>
+
+      <a href="/editar_aluno" class="menu-card"> 
+        <div class="menu-icon">👨‍🎓</div>
+        <h3>Editar Aluno</h3>
+        <p>Atualize os dados cadastrais de um aluno</p>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

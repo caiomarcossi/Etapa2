@@ -1,13 +1,8 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-  <meta charset="UTF-8">
-  <title>EstatÃ­stica das Notas</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-</head>
-<body>
-  <div class="container mt-5">
-    <h2>EstatÃ­stica das Notas</h2>
+<%- include('header', { title: 'Estatística das Notas'}) %>
+    <div class="welcome-section">
+      <h3>Estatística das Notas 📈<h3>
+    </div>
+
     <ul class="list-group mb-3">
       <li class="list-group-item">
         <strong>Maior nota:</strong> <%= parseFloat(maiorNota[0].nota).toFixed(1) %> (<%= maiorNota[0].disciplina %>)
@@ -16,19 +11,17 @@
         <strong>Menor nota:</strong> <%= parseFloat(menorNota[0].nota).toFixed(1) %> (<%= menorNota[0].disciplina %>)
       </li>
       <li class="list-group-item">
-        <strong>MÃŠdia das notas deste aluno:</strong> <%= parseFloat(media_aluno[0].media).toFixed(2) %>
+        <strong>Média das notas deste aluno:</strong> <%= parseFloat(media_aluno[0].media).toFixed(2) %>
       </li>
       <li class="list-group-item">
-        <strong>Desvio padrao das notas deste aluno:</strong> <%= parseFloat(desvio_aluno[0].desvio).toFixed(2) %>
+        <strong>Desvio padrão das notas deste aluno:</strong> <%= parseFloat(desvio_aluno[0].desvio).toFixed(2) %>
       </li>
       <li class="list-group-item">
-        <strong>MÃŠdia das notas de todos os alunos:</strong> <%= parseFloat(media[0].media).toFixed(2) %>
+        <strong>Média das notas de todos os alunos:</strong> <%= parseFloat(media[0].media).toFixed(2) %>
       </li>
       <li class="list-group-item">
-        <strong>Desvio padrao das notas de todos os alunos:</strong> <%= parseFloat(desvio[0].desvio).toFixed(2) %>
+        <strong>Desvio padrão das notas de todos os alunos:</strong> <%= parseFloat(desvio[0].desvio).toFixed(2) %>
       </li>
     </ul>
-    <a href="/" class="btn btn-secondary">Voltar</a>
-  </div>
-</body>
-</html>
+
+<%- include('footer') %>
